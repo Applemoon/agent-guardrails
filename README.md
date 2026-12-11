@@ -8,7 +8,7 @@ I don't trust the agent with anything irreversible, and I don't fully trust myse
 
 ## Hooks
 
-A permission pattern matches the start of a command. A dangerous flag can sit anywhere, and the command can be the second half of `a && b`. So the hooks parse the command instead. They only ask or deny, never allow.
+A permission pattern is weak at constraining arguments: `Bash(git push *)` does not stop `git -C . push`, and a flag can sit anywhere. So the hooks parse the command instead. They only ask or deny, never allow.
 
 `destructive-push-gate.py` asks me before
 
