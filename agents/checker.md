@@ -1,7 +1,7 @@
 ---
 name: checker
 description: Checks a draft or a research result against its sources and returns the claims that lack one. Started by the main session before such text reaches him.
-model: claude-sonnet-5-5
+model: sonnet
 effort: medium
 maxTurns: 30
 omitClaudeMd: true

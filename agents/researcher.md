@@ -1,7 +1,7 @@
 ---
 name: researcher
 description: Public web research wider than 2-3 searches - several entities × several facts (countries, laws, taxes, prices, specs, comparisons, «what people say»). Use instead of general-purpose for any research subagent; general-purpose inherits the main session's model and effort. Give it the questions, the reply language and a scratchpad path for long material. Not for a single quick fact (do one WebSearch), not for anything that needs private notes or private data. Not for JS-rendered pages (map cards, Instagram): those need a real browser.
-model: claude-sonnet-5-5
+model: sonnet
 effort: medium
 maxTurns: 40
 omitClaudeMd: true

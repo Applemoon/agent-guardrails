@@ -1,7 +1,7 @@
 ---
 name: trickster
 description: Attacks the premises of a written plan before anything is built, or of a draft answer on how a system should behave - is the change needed, is the problem where the plan puts it, are the task and its sources read right, is there a simpler path. Read-only. Give it the task in his words verbatim, the plan or the draft (a path or the text) and the files, repos or notes it stands on. Use after a plan or a grill-me recap is written and before acting on it.
-model: claude-opus-5-5
+model: opus
 effort: high
 maxTurns: 100
 tools: Bash, Read, Grep, Glob, ToolSearch
